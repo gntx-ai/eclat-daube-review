@@ -47,7 +47,7 @@
       <div class="hero-icon reveal">📦</div>
       <p class="section-kicker reveal">Sprint Review · Odoo Inventory</p>
       <h1 class="reveal title-gradient">Entrepôt & flux logistiques<br>Entreprise de parfum</h1>
-      <p class="reveal subtitle">Objectif du sprint : configurer dans Odoo la structure de l’entrepôt, les emplacements, les routes multi-étapes, la réception et la livraison en 3 étapes, puis préparer une démonstration métier claire. [web:22][web:31][web:65]</p>
+      <p class="reveal subtitle">Objectif du sprint : configurer dans Odoo la structure de l’entrepôt, les emplacements, les routes multi-étapes, la réception et la livraison en 3 étapes, puis préparer une démonstration métier claire.</p>
       <div class="reveal flex-center">
         <span class="pill">WH-01 à WH-07</span>
         <span class="pill">Flux 3 étapes</span>
@@ -69,19 +69,19 @@
       <div class="grid grid-cols-2 gap-6 mt-6">
         <div class="glass rounded-3xl p-7 reveal mini-card hover:-translate-y-1 transition">
           <h3 class="text-accent-1 text-xl font-bold mb-3">WH-01 · Entrepôt</h3>
-          <p class="text-text-secondary">Création de l’entrepôt avec son adresse physique afin d’attacher correctement les opérations logistiques au site. [web:64]</p>
+          <p class="text-text-secondary">Création de l’entrepôt avec son adresse physique afin d’attacher correctement les opérations logistiques au site.</p>
         </div>
         <div class="glass rounded-3xl p-7 reveal mini-card hover:-translate-y-1 transition">
           <h3 class="text-accent-1 text-xl font-bold mb-3">WH-02 · Emplacements</h3>
-          <p class="text-text-secondary">Configuration des locations et sous-locations avec <em>Storage Locations</em> pour tracer chaque mouvement avec précision. [web:23]</p>
+          <p class="text-text-secondary">Configuration des locations et sous-locations avec <em>Storage Locations</em> pour tracer chaque mouvement avec précision.</p>
         </div>
         <div class="glass rounded-3xl p-7 reveal mini-card hover:-translate-y-1 transition">
           <h3 class="text-accent-1 text-xl font-bold mb-3">WH-03 à WH-05 · Routes</h3>
-          <p class="text-text-secondary">Activation de <em>Multi-Step Routes</em>, réception en 3 étapes et livraison en 3 étapes selon les flux standard d’Odoo. [web:65][web:22][web:31]</p>
+          <p class="text-text-secondary">Activation de <em>Multi-Step Routes</em>, réception en 3 étapes et livraison en 3 étapes selon les flux standard d’Odoo.</p>
         </div>
         <div class="glass rounded-3xl p-7 reveal mini-card hover:-translate-y-1 transition">
           <h3 class="text-accent-1 text-xl font-bold mb-3">WH-06 à WH-07 · Anticipation</h3>
-          <p class="text-text-secondary">Visualisation du stock prévisionnel et configuration d’une règle de réapprovisionnement sur un produit test. [web:76][web:78]</p>
+          <p class="text-text-secondary">Visualisation du stock prévisionnel et configuration d’une règle de réapprovisionnement sur un produit test.</p>
         </div>
       </div>
     </div>
@@ -96,9 +96,9 @@
       <p class="section-kicker reveal">Architecture cible</p>
       <h2 class="reveal slide-title">Structure de l’entrepôt parfum</h2>
       <div class="grid grid-cols-3 gap-5 mt-6">
-        <div class="glass rounded-3xl p-6 reveal hover:-translate-y-1 transition"><h3 class="text-lg font-bold text-accent-1 mb-3">Zones d’entrée</h3><p class="text-text-secondary">WH/Input puis WH/Quality Control pour contrôler les matières premières avant la mise en stock. [web:22]</p></div>
-        <div class="glass rounded-3xl p-6 reveal hover:-translate-y-1 transition"><h3 class="text-lg font-bold text-accent-1 mb-3">Stock interne</h3><p class="text-text-secondary">WH/Stock avec sous-emplacements : MatieresPremieres, ParfumsPremium, ParfumsClassiques et Coffrets. [web:23]</p></div>
-        <div class="glass rounded-3xl p-6 reveal hover:-translate-y-1 transition"><h3 class="text-lg font-bold text-accent-1 mb-3">Zones de sortie</h3><p class="text-text-secondary">WH/Packing puis WH/Output pour le flux de préparation et d’expédition client. [web:31]</p></div>
+        <div class="glass rounded-3xl p-6 reveal hover:-translate-y-1 transition"><h3 class="text-lg font-bold text-accent-1 mb-3">Zones d’entrée</h3><p class="text-text-secondary">WH/Input puis WH/Quality Control pour contrôler les matières premières avant la mise en stock.</p></div>
+        <div class="glass rounded-3xl p-6 reveal hover:-translate-y-1 transition"><h3 class="text-lg font-bold text-accent-1 mb-3">Stock interne</h3><p class="text-text-secondary">WH/Stock avec sous-emplacements : MatieresPremieres, ParfumsPremium, ParfumsClassiques et Coffrets.</p></div>
+        <div class="glass rounded-3xl p-6 reveal hover:-translate-y-1 transition"><h3 class="text-lg font-bold text-accent-1 mb-3">Zones de sortie</h3><p class="text-text-secondary">WH/Packing puis WH/Output pour le flux de préparation et d’expédition client.</p></div>
       </div>
       <div class="glass rounded-3xl p-7 mt-6 reveal">
         <div class="architecture-grid">
@@ -128,13 +128,13 @@
         <table>
           <thead><tr><th>Étape</th><th>Action</th><th>Résultat attendu</th></tr></thead>
           <tbody>
-            <tr><td>1</td><td>Créer l’entrepôt dans <strong>Inventory &gt; Configuration &gt; Warehouses</strong>.</td><td>Base logistique créée avec nom, code et adresse. [web:64]</td></tr>
-            <tr><td>2</td><td>Activer <strong>Storage Locations</strong>.</td><td>Les emplacements hiérarchiques deviennent configurables. [web:23]</td></tr>
-            <tr><td>3</td><td>Créer Input, Quality, Stock, Packing, Output et sous-locations.</td><td>Arborescence physique cohérente avec le métier. [web:23]</td></tr>
-            <tr><td>4</td><td>Activer <strong>Multi-Step Routes</strong>.</td><td>Les routes push/pull et flux multi-étapes deviennent disponibles. [web:65]</td></tr>
-            <tr><td>5</td><td>Choisir la réception en 3 étapes sur l’entrepôt.</td><td>Flux Input → Quality → Stock. [web:22]</td></tr>
-            <tr><td>6</td><td>Choisir la livraison en 3 étapes sur l’entrepôt.</td><td>Flux Pick → Pack → Output → Deliver. [web:31][web:14]</td></tr>
-            <tr><td>7</td><td>Configurer stock futur et règle de réapprovisionnement.</td><td>Visibilité sur la rupture et déclenchement d’achat. [web:76][web:78]</td></tr>
+            <tr><td>1</td><td>Créer l’entrepôt dans <strong>Inventory &gt; Configuration &gt; Warehouses</strong>.</td><td>Base logistique créée avec nom, code et adresse.</td></tr>
+            <tr><td>2</td><td>Activer <strong>Storage Locations</strong>.</td><td>Les emplacements hiérarchiques deviennent configurables.</td></tr>
+            <tr><td>3</td><td>Créer Input, Quality, Stock, Packing, Output et sous-locations.</td><td>Arborescence physique cohérente avec le métier.</td></tr>
+            <tr><td>4</td><td>Activer <strong>Multi-Step Routes</strong>.</td><td>Les routes push/pull et flux multi-étapes deviennent disponibles.</td></tr>
+            <tr><td>5</td><td>Choisir la réception en 3 étapes sur l’entrepôt.</td><td>Flux Input → Quality → Stock.</td></tr>
+            <tr><td>6</td><td>Choisir la livraison en 3 étapes sur l’entrepôt.</td><td>Flux Pick → Pack → Output → Deliver.</td></tr>
+            <tr><td>7</td><td>Configurer stock futur et règle de réapprovisionnement.</td><td>Visibilité sur la rupture et déclenchement d’achat.</td></tr>
           </tbody>
         </table>
       </div>
@@ -152,19 +152,19 @@
       <div class="grid grid-cols-2 gap-6 mt-6">
         <div class="glass rounded-3xl p-7 reveal hover:-translate-y-1 transition">
           <h3 class="text-accent-1 text-xl font-bold mb-3">UC-1 · Réception fournisseur</h3>
-          <p class="text-text-secondary">Créer un achat de parfums finis, valider la réception en Input, transférer en Quality Control puis en Stock si le lot est conforme. [web:22]</p>
+          <p class="text-text-secondary">Créer un achat de parfums finis, valider la réception en Input, transférer en Quality Control puis en Stock si le lot est conforme.</p>
         </div>
         <div class="glass rounded-3xl p-7 reveal hover:-translate-y-1 transition">
           <h3 class="text-accent-1 text-xl font-bold mb-3">UC-2 · Livraison client</h3>
-          <p class="text-text-secondary">Créer une vente de parfum fini, valider le picking, le packing puis la livraison en sortie depuis Output. [web:31][web:14]</p>
+          <p class="text-text-secondary">Créer une vente de parfum fini, valider le picking, le packing puis la livraison en sortie depuis Output.</p>
         </div>
         <div class="glass rounded-3xl p-7 reveal hover:-translate-y-1 transition">
           <h3 class="text-accent-1 text-xl font-bold mb-3">UC-3 · Stock prévisionnel</h3>
-          <p class="text-text-secondary">Consulter la quantité future d’un produit test afin d’anticiper un manque avant la rupture réelle. [web:75][web:76]</p>
+          <p class="text-text-secondary">Consulter la quantité future d’un produit test afin d’anticiper un manque avant la rupture réelle.</p>
         </div>
         <div class="glass rounded-3xl p-7 reveal hover:-translate-y-1 transition">
           <h3 class="text-accent-1 text-xl font-bold mb-3">UC-4 · Réapprovisionnement</h3>
-          <p class="text-text-secondary">Appliquer une règle de réapprovisionnement avec minimum, maximum et délai fournisseur pour générer l’achat au bon moment. [web:78][web:79]</p>
+          <p class="text-text-secondary">Appliquer une règle de réapprovisionnement avec minimum, maximum et délai fournisseur pour générer l’achat au bon moment.</p>
         </div>
       </div>
     </div>
@@ -192,7 +192,7 @@
             <div class="text-accent-1 ml-4">↓</div>
             <div class="pill self-start">Conforme ? Oui → WH/Stock / Non → blocage</div>
           </div>
-          <p class="text-sm text-text-muted mt-4">Le flux Input → Quality → Stock correspond au standard Odoo pour la réception en trois étapes. [web:22]</p>
+          <p class="text-sm text-text-muted mt-4">Le flux Input → Quality → Stock correspond au standard Odoo pour la réception en trois étapes.</p>
         </div>
         <div class="glass rounded-3xl p-7 reveal">
           <h3 class="text-accent-1 text-xl font-bold mb-4">Outbound 3 steps</h3>
@@ -207,7 +207,7 @@
             <div class="text-accent-1 ml-4">↓</div>
             <div class="pill self-start">Livraison client</div>
           </div>
-          <p class="text-sm text-text-muted mt-4">Le flux Pick → Pack → Ship/Output suit le modèle Odoo de livraison en trois étapes. [web:31][web:14]</p>
+          <p class="text-sm text-text-muted mt-4">Le flux Pick → Pack → Ship/Output suit le modèle Odoo de livraison en trois étapes.</p>
         </div>
       </div>
     </div>
@@ -229,9 +229,9 @@
       </div>
       <div class="glass rounded-3xl p-7 mt-6 reveal">
         <ul class="space-y-3 text-text-secondary text-lg">
-          <li class="reveal list-item">Préparer au moins une commande d’achat confirmée pour illustrer la réception en 3 étapes. [web:22]</li>
-          <li class="reveal list-item">Préparer une commande client confirmée pour illustrer le picking, le packing et la livraison d'une variante déjà en stock. [web:31]</li>
-          <li class="reveal list-item">Configurer une règle de réapprovisionnement sur un produit critique pour montrer la logique de stock futur. [web:78][web:79]</li>
+          <li class="reveal list-item">Préparer au moins une commande d’achat confirmée pour illustrer la réception en 3 étapes.</li>
+          <li class="reveal list-item">Préparer une commande client confirmée pour illustrer le picking, le packing et la livraison d'une variante déjà en stock.</li>
+          <li class="reveal list-item">Configurer une règle de réapprovisionnement sur un produit critique pour montrer la logique de stock futur.</li>
         </ul>
       </div>
     </div>
@@ -247,9 +247,9 @@
       <h2 class="reveal slide-title">Ordre de démonstration</h2>
       <div class="grid grid-cols-2 gap-8 mt-6 items-start">
         <div class="reveal">
-          <div class="glass rounded-3xl p-7 mb-5"><h3 class="text-accent-1 text-xl font-bold mb-3">1. Montrer le paramétrage</h3><p class="text-text-secondary">Fiche entrepôt, options Storage Locations et Multi-Step Routes, puis arborescence des locations. [web:64][web:23][web:65]</p></div>
-          <div class="glass rounded-3xl p-7 mb-5"><h3 class="text-accent-1 text-xl font-bold mb-3">2. Réception fournisseur</h3><p class="text-text-secondary">Valider Input, Quality Control, puis Stock sur un lot de parfums reçus. [web:22]</p></div>
-          <div class="glass rounded-3xl p-7"><h3 class="text-accent-1 text-xl font-bold mb-3">3. Livraison client</h3><p class="text-text-secondary">Valider picking, packing puis sortie Output sur un parfum fini. [web:31][web:14]</p></div>
+          <div class="glass rounded-3xl p-7 mb-5"><h3 class="text-accent-1 text-xl font-bold mb-3">1. Montrer le paramétrage</h3><p class="text-text-secondary">Fiche entrepôt, options Storage Locations et Multi-Step Routes, puis arborescence des locations.</p></div>
+          <div class="glass rounded-3xl p-7 mb-5"><h3 class="text-accent-1 text-xl font-bold mb-3">2. Réception fournisseur</h3><p class="text-text-secondary">Valider Input, Quality Control, puis Stock sur un lot de parfums reçus.</p></div>
+          <div class="glass rounded-3xl p-7"><h3 class="text-accent-1 text-xl font-bold mb-3">3. Livraison client</h3><p class="text-text-secondary">Valider picking, packing puis sortie Output sur un parfum fini.</p></div>
         </div>
         <div class="glass rounded-3xl p-7 reveal">
           <h3 class="text-accent-1 text-xl font-bold mb-5">4. Stock futur et réappro</h3>
@@ -271,7 +271,7 @@
               <div class="bar-track"><div class="bar-fill" data-width="80"></div></div>
             </div>
           </div>
-          <p class="text-sm text-text-muted mt-5">La review doit montrer l’incrément fonctionnel terminé et recueillir du feedback sur le résultat livré. [web:50][web:77]</p>
+          <p class="text-sm text-text-muted mt-5">La review doit montrer l’incrément fonctionnel terminé et recueillir du feedback sur le résultat livré.</p>
         </div>
       </div>
     </div>
@@ -287,10 +287,10 @@
       <h2 class="reveal slide-title">Pitch de sprint review</h2>
       <div class="glass rounded-3xl p-8 reveal">
         <ul class="space-y-4 text-[1.08rem] text-text-secondary">
-          <li class="reveal list-item"><strong>Introduction :</strong> “Dans ce sprint, j’ai configuré la base logistique de l’entrepôt dans Odoo pour une entreprise de création de parfum.” [web:64][web:23]</li>
-          <li class="reveal list-item"><strong>Valeur livrée :</strong> “L’objectif était de structurer l’entrepôt, d’activer les emplacements et de mettre en place des flux entrants et sortants en 3 étapes.” [web:22][web:31][web:65]</li>
-          <li class="reveal list-item"><strong>Démo :</strong> “Je vais montrer la structure de l’entrepôt, puis une réception fournisseur, une livraison client et enfin le stock prévisionnel avec une règle de réapprovisionnement.” [web:22][web:31][web:78]</li>
-          <li class="reveal list-item"><strong>Clôture :</strong> “Le sprint fournit un flux logistique de base opérationnel, qui servira de fondation pour la suite du projet.” [web:50][web:77]</li>
+          <li class="reveal list-item"><strong>Introduction :</strong> “Dans ce sprint, j’ai configuré la base logistique de l’entrepôt dans Odoo pour une entreprise de création de parfum.”</li>
+          <li class="reveal list-item"><strong>Valeur livrée :</strong> “L’objectif était de structurer l’entrepôt, d’activer les emplacements et de mettre en place des flux entrants et sortants en 3 étapes.”</li>
+          <li class="reveal list-item"><strong>Démo :</strong> “Je vais montrer la structure de l’entrepôt, puis une réception fournisseur, une livraison client et enfin le stock prévisionnel avec une règle de réapprovisionnement.”</li>
+          <li class="reveal list-item"><strong>Clôture :</strong> “Le sprint fournit un flux logistique de base opérationnel, qui servira de fondation pour la suite du projet.”</li>
         </ul>
       </div>
     </div>
@@ -307,7 +307,7 @@
       <div class="hero-icon reveal">✅</div>
       <p class="section-kicker reveal">Clôture</p>
       <h2 class="reveal slide-title">Sprint prêt à être démontré</h2>
-      <p class="reveal subtitle">La démonstration live ou vidéo doit maintenant montrer uniquement le flux fonctionnel réellement configuré dans Odoo, avec des parfums finis déjà gérés comme produits stockables et des données simples préparées à l’avance. [web:50][web:55][web:77]</p>
+      <p class="reveal subtitle">La démonstration live ou vidéo doit maintenant montrer uniquement le flux fonctionnel réellement configuré dans Odoo, avec des parfums finis déjà gérés comme produits stockables et des données simples préparées à l’avance.</p>
       <div class="reveal flex-center">
         <span class="pill">1 structure</span>
         <span class="pill">2 flux 3 étapes</span>
